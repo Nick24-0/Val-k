@@ -1,0 +1,6 @@
+.env.local
+.env*
+.datos-pruebas/
+.DS_Store
+._*
+__pycache__/
