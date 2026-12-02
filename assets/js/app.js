@@ -495,7 +495,7 @@
           </div>
         </div>
         <div class="footer-cols">
-          ${col('Navegación', [['Inicio', 'index.html'], ['Colecciones', 'colecciones.html'], ['Espacios', 'espacios.html'], ['Catálogo', 'colecciones.html#catalogo'], ['Nosotros', 'nosotros.html']])}
+          ${col('Navegación', [['Inicio', 'index.html'], ['Colecciones', 'colecciones.html'], ['Espacios', 'espacios.html'], ['Nosotros', 'nosotros.html']])}
           ${col('Recursos', [['Descargables', '#', 'info:descargables'], ['Texturas y acabados', '#', 'info:texturas'], ['Preguntas frecuentes', '#', 'info:faq']])}
           ${col('Legal', [['Políticas de privacidad', '#', 'info:privacidad'], ['Políticas de garantía', '#', 'info:garantia'], ['Términos y condiciones', '#', 'info:terminos']])}
           <div>
